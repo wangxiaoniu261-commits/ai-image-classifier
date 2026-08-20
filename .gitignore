@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 输入图片（用户自己的数据）
+input/
+
+# 输出数据（处理过程中生成）
+output/
+archive/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# 环境变量
+.env
+.env.local
+
+# Temporary files
+temp/
+tmp/
+cache/
+logs/

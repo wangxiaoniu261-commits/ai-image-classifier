@@ -1,0 +1,12 @@
+# AI图片自动分类工具 - Python依赖
+# 安装：pip install -r requirements.txt
+# 最后更新：2026-08-19
+
+# 图片处理
+Pillow>=12.3.0
+
+# 感知哈希（pHash）用于视觉查重
+ImageHash>=4.3.2
+
+# 阿里云通义千问VL多模态大模型（AI分类）
+dashscope>=1.27.0
